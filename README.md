@@ -86,8 +86,6 @@ Download the dataset from the [official GPCV page](https://gpcv.whu.edu.cn/data/
 
 The U-Net scripts take `--data_root` (default `data/raw`). The baselines read `baseline_nbs/data/raw/satellite_dataset_I/` (see `baseline_nbs/src/config.py`).
 
-> `data/raw/` is gitignored. Do not commit the dataset.
-
 ---
 
 ## Method
